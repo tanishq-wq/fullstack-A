@@ -1,0 +1,197 @@
+Project Goal:
+Build a Scalable Full-Stack Web Application with Authentication & Dashboard within 3 days, using modern best practices, clean code, and production-ready structure.
+
+🧩 Tech Stack
+
+Frontend: React.js (with Vite)
+
+Styling: Tailwind CSS
+
+Backend: Node.js + Express.js
+
+Database: MongoDB (Mongoose)
+
+Authentication: JWT (Access Token)
+
+Password Security: bcrypt
+
+API Testing: Postman-ready endpoints
+
+📁 Project Structure
+
+Create two folders inside the repo:
+
+/frontend
+/backend
+
+🚀 FRONTEND REQUIREMENTS (Primary Focus)
+🔹 Core Features
+
+Authentication
+
+Register
+
+Login
+
+Logout
+
+JWT stored securely (localStorage)
+
+Protected routes using React Router
+
+Dashboard
+
+Fetch and display logged-in user profile
+
+CRUD operations on a sample entity (Tasks)
+
+Search & filter tasks
+
+Logout button
+
+Forms & Validation
+
+Client-side validation
+
+Server error handling display
+
+Proper loading & error states
+
+UI/UX
+
+Responsive design (mobile + desktop)
+
+Clean modern dashboard UI
+
+Tailwind utility classes
+
+Reusable components
+
+🔹 Frontend Pages
+
+/register
+
+/login
+
+/dashboard (protected)
+
+/dashboard/tasks
+
+🔹 Frontend Architecture
+/frontend/src
+ ├── components/
+ ├── pages/
+ ├── services/api.js
+ ├── context/AuthContext.jsx
+ ├── hooks/
+ ├── utils/
+ └── App.jsx
+
+🛠 BACKEND REQUIREMENTS (Supportive)
+🔹 Features
+
+Authentication APIs
+
+POST /api/auth/register
+
+POST /api/auth/login
+
+JWT generation & validation
+
+User APIs
+
+GET /api/user/profile
+
+PUT /api/user/profile
+
+Task APIs (CRUD)
+
+POST /api/tasks
+
+GET /api/tasks
+
+PUT /api/tasks/:id
+
+DELETE /api/tasks/:id
+
+Security
+
+Password hashing using bcrypt
+
+JWT middleware
+
+Protected routes
+
+Input validation
+
+Centralized error handling
+
+🔹 Backend Architecture
+/backend
+ ├── controllers/
+ ├── models/
+ ├── routes/
+ ├── middleware/
+ ├── config/db.js
+ ├── utils/
+ └── server.js
+
+🔐 Security Best Practices
+
+Hash passwords before storing
+
+Validate JWT on every protected request
+
+Use environment variables
+
+Prevent unauthorized access
+
+Proper HTTP status codes
+
+📦 Deliverables
+
+Fully working frontend + backend
+
+Authentication with JWT
+
+Dashboard with CRUD operations
+
+MongoDB connection
+
+Postman-ready API
+
+README.md explaining:
+
+Setup steps
+
+API usage
+
+How to scale for production
+
+📈 Scalability Notes (IMPORTANT)
+
+Include a section explaining:
+
+Component-based frontend scaling
+
+Backend modular structure
+
+Using Docker in future
+
+Load balancing
+
+Environment separation (dev/prod)
+
+Token refresh strategy
+
+🎯 Output Expectations
+
+Clean, readable, commented code
+
+Production-ready folder structure
+
+No placeholders — implement real logic
+
+Fully functional app
+
+🟢 Start generating the complete project now.
